@@ -1,42 +1,48 @@
-# 안녕하세요, KUMAVINI입니다
-
-취미로 로봇을 직접 설계해 움직이고, 내 PC에서 돌아가는 AI 도구를 만듭니다.
-
-## 프로젝트
+<img src="images/banner.png" alt="KUMAVINI. 취미로 만들고 싶은 걸 만듭니다. 로봇, 3D 모델링, 로컬 AI 도구" width="100%">
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/KUMAVINI/2025-mobile-manipulator"><img src="https://raw.githubusercontent.com/KUMAVINI/2025-mobile-manipulator/main/images/robot-side.jpg" alt="무한궤도 모바일 매니퓰레이터"></a>
+      <a href="https://github.com/KUMAVINI/2025-mobile-manipulator"><img src="images/mobile-manipulator.jpg" alt="검은색 아크릴 상판을 단 무한궤도 모바일 매니퓰레이터" width="100%"></a>
       <h3><a href="https://github.com/KUMAVINI/2025-mobile-manipulator">2025 모바일 매니퓰레이터</a></h3>
-      무한궤도 차체에 로봇팔을 얹은 ROS2 로봇. 기구 설계와 제작부터 지도 작성, 자율주행까지 진행했습니다.
+      <p>무한궤도 차체에 로봇팔을 얹은 로봇. 설계와 제작부터 지도 작성, 자율주행까지.</p>
+      <p><code>ROS2</code> <code>DYNAMIXEL</code> <code>Fusion 360</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KUMAVINI/Kuma-Harness"><img src="https://raw.githubusercontent.com/KUMAVINI/Kuma-Harness/HEAD/docs/images/banner.jpg" alt="Kuma-Harness"></a>
+      <a href="https://github.com/KUMAVINI/Kuma-Harness"><img src="images/kuma-harness.jpg" alt="노트북을 쓰는 곰을 그린 Kuma-Harness 그림" width="100%"></a>
       <h3><a href="https://github.com/KUMAVINI/Kuma-Harness">Kuma-Harness</a></h3>
-      로컬 AI 모델로 대화, 코드 편집, 이미지 생성을 하는 Windows 데스크톱 앱.
+      <p>로컬 AI 모델로 대화, 코드 편집, 이미지 생성을 하는 Windows 데스크톱 앱.</p>
+      <p><code>Python</code> <code>PySide6</code> <code>Vulkan</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/KUMAVINI/Image2Live-for-live2d"><img src="https://raw.githubusercontent.com/KUMAVINI/Image2Live-for-live2d/HEAD/docs/fresh-nod.gif" alt="Image2Live로 만든 끄덕임 모션"></a>
+      <a href="https://github.com/KUMAVINI/Image2Live-for-live2d"><img src="images/image2live.jpg" alt="캐릭터를 파츠로 나눈 Image2Live 편집 화면" width="100%"></a>
       <h3><a href="https://github.com/KUMAVINI/Image2Live-for-live2d">Image2Live for Live2D</a></h3>
-      일러스트 한 장을 파츠로 나누고 움직이는 캐릭터로 만드는 편집기.
+      <p>일러스트 한 장을 파츠로 나누고 움직이는 캐릭터로 만드는 편집기.</p>
+      <p><code>Python</code> <code>Live2D</code> <code>SAM</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KUMAVINI/make-lora-collect-lora"><img src="https://raw.githubusercontent.com/KUMAVINI/make-lora-collect-lora/HEAD/docs/screenshots/llm-beginner.png" alt="MLCL 학습 화면"></a>
+      <a href="https://github.com/KUMAVINI/make-lora-collect-lora"><img src="images/mlcl.jpg" alt="MLCL의 LoRA 학습 준비 화면" width="100%"></a>
       <h3><a href="https://github.com/KUMAVINI/make-lora-collect-lora">MLCL</a></h3>
-      언어 모델과 이미지 모델의 LoRA를 내 GPU로 학습하는 데스크톱 앱.
+      <p>언어 모델과 이미지 모델의 LoRA를 내 GPU로 학습하는 데스크톱 앱.</p>
+      <p><code>Python</code> <code>PyTorch</code> <code>CUDA</code></p>
     </td>
   </tr>
 </table>
 
-## 사용하는 기술
+### 도구
 
 - **로봇:** ROS2, TurtleBot3, Cartographer, Navigation, DYNAMIXEL, OpenCR
-- **설계와 제작:** Fusion 360, 3D 프린팅, 레이저 커팅
+- **설계와 제작:** Fusion 360, FDM·레진 3D 프린터, 레이저 커팅과 각인
 - **소프트웨어:** Python, PySide6, PyTorch
 
-## 제작 기록
+### 블로그에서
 
-[네이버 블로그](https://blog.naver.com/dhelwllcd)
+[**만들고 싶은 곳**](https://blog.naver.com/dhelwllcd)에 ROS2, 3D 모델링, 회로 작업을 기록합니다.
+
+- [TurtleBot3의 라이다를 다른 모델로 바꾸는 법](https://blog.naver.com/dhelwllcd/224043701047)
+- [OpenMANIPULATOR-X를 XY축으로 움직이게 만들기](https://blog.naver.com/dhelwllcd/223797459159)
+- [Fusion 360에서 곡면에 문양 넣기](https://blog.naver.com/dhelwllcd/223823795798)
+- [3D 프린터로 도색부스 만들기](https://blog.naver.com/dhelwllcd/223859360614)
+- [아두이노로 함수발생기 만들기](https://blog.naver.com/dhelwllcd/221455890783) (2019)
