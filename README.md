@@ -39,8 +39,8 @@
       <a href="https://github.com/KUMAVINI/R.E.P.O_Figure"><img src="images/3d-modeling.jpg" alt="직접 모델링하고 도색한 R.E.P.O. 피규어" width="100%"></a>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/KUMAVINI/R.E.P.O_Figure">R.E.P.O. 피규어와 3D 모델링</a></h3>
-      <p>누르면 입이 벌어지는 R.E.P.O. 피규어, 조명이 켜지는 디오라마, PC 오픈 케이스, 작업실 도구까지.</p>
+      <h3><a href="https://github.com/KUMAVINI/R.E.P.O_Figure">R.E.P.O. 피규어</a></h3>
+      <p>게임 캐릭터를 모델링하고 출력해 도색한 피규어. 누르면 입이 벌어집니다.</p>
       <p><code>Fusion 360</code> <code>3D 프린팅</code> <code>도색</code></p>
     </td>
   </tr>
