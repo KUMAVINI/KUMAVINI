@@ -33,7 +33,7 @@
 
 ### 도구
 
-- **로봇:** ROS2, TurtleBot3, Cartographer, Navigation, DYNAMIXEL, OpenCR
+- **로봇:** ROS2, Cartographer, Navigation, DYNAMIXEL, OpenCR
 - **설계와 제작:** Fusion 360, FDM·레진 3D 프린터, 레이저 커팅과 각인
 - **소프트웨어:** Python, PySide6, PyTorch
 
