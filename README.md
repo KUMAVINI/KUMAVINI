@@ -37,12 +37,6 @@
 - **설계와 제작:** Fusion 360, FDM·레진 3D 프린터, 레이저 커팅과 각인
 - **소프트웨어:** Python, PySide6, PyTorch
 
-### 블로그에서
+### 블로그
 
-[**만들고 싶은 곳**](https://blog.naver.com/dhelwllcd)에 ROS2, 3D 모델링, 회로 작업을 기록합니다.
-
-- [TurtleBot3의 라이다를 다른 모델로 바꾸는 법](https://blog.naver.com/dhelwllcd/224043701047)
-- [OpenMANIPULATOR-X를 XY축으로 움직이게 만들기](https://blog.naver.com/dhelwllcd/223797459159)
-- [Fusion 360에서 곡면에 문양 넣기](https://blog.naver.com/dhelwllcd/223823795798)
-- [3D 프린터로 도색부스 만들기](https://blog.naver.com/dhelwllcd/223859360614)
-- [아두이노로 함수발생기 만들기](https://blog.naver.com/dhelwllcd/221455890783) (2019)
+[**만들고 싶은 곳**](https://blog.naver.com/dhelwllcd): 로봇 제작기와 3D 모델링, 3D 프린팅, 레이저 각인, 회로 작업을 기록하는 블로그입니다.
