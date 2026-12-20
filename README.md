@@ -35,24 +35,41 @@
   </tr>
 </table>
 
-### 이런 것도 만들었습니다(3D 모델링 취미)
+### 이런 것도 만들었습니다 (3D 모델링 취미)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KUMAVINI/R.E.P.O_Figure"><img src="images/3d-modeling.jpg" alt="직접 모델링하고 도색한 R.E.P.O. 피규어" width="100%"></a>
-      <h3><a href="https://github.com/KUMAVINI/R.E.P.O_Figure">R.E.P.O. 피규어</a></h3>
-      <p>게임 캐릭터를 모델링하고 출력해 도색한 피규어. 누르면 입이 벌어집니다.</p>
-      <p><code>Fusion 360</code> <code>3D 프린팅</code> <code>도색</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/KUMAVINI/R.E.P.O_Figure"><img src="images/made-figure.jpg" alt="직접 모델링하고 도색한 R.E.P.O. 피규어" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/KUMAVINI/R.E.P.O_Figure"><b>R.E.P.O. 피규어</b></a>
+      <br>
+      누르면 입이 벌어지는 피규어
+      <br>
+      <sub>2026.06</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-"><img src="images/modeling-archive.jpg" alt="조명이 켜지는 라이브하우스 디오라마" width="100%"></a>
-      <h3><a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-">3D 모델링 작업 모음</a></h3>
-      <p>라이브하우스 디오라마, 캐릭터, PC 오픈 케이스, 작업실 도구.</p>
-      <p><code>Fusion 360</code> <code>3D 프린팅</code> <code>레진 출력</code></p>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#라이브하우스-디오라마-2025년-3월"><img src="images/made-diorama.jpg" alt="조명을 켠 라이브하우스 디오라마" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#라이브하우스-디오라마-2025년-3월"><b>라이브하우스 디오라마</b></a>
+      <br>
+      무대 조명이 켜지는 모형
+      <br>
+      <sub>2025.03</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#pc-오픈-케이스-2025년-12월"><img src="images/made-pc-case.jpg" alt="3D 프린터로 만든 PC 오픈 케이스" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#pc-오픈-케이스-2025년-12월"><b>PC 오픈 케이스</b></a>
+      <br>
+      공개 모델을 개조한 케이스
+      <br>
+      <sub>2025.12</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">나나치, 오구리 캡 같은 캐릭터와 작업실 도구는 <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-"><b>3D 모델링 작업 모음</b></a>에 있습니다.</p>
 
 ### 도구
 
