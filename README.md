@@ -86,8 +86,8 @@
 
 ## 🖨️ 3D 모델링
 
-| 라이브하우스 디오라마 | PC 오픈 케이스 | 3D 프린터 에어 덕트 |
+| 라이브하우스 디오라마 | PC 오픈 케이스 | 오구리 캡 |
 |:---:|:---:|:---:|
-| <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#라이브하우스-디오라마-2025년-3월"><img src="images/made-diorama.jpg" alt="라이브하우스 디오라마" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#pc-오픈-케이스-2025년-12월"><img src="images/made-pc-case.jpg" alt="PC 오픈 케이스" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#작업실에서-쓰는-것들"><img src="images/made-duct.jpg" alt="3D 프린터 에어 덕트" width="260"></a> |
+| <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#라이브하우스-디오라마-2025년-3월"><img src="images/made-diorama.jpg" alt="라이브하우스 디오라마" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#pc-오픈-케이스-2025년-12월"><img src="images/made-pc-case.jpg" alt="PC 오픈 케이스" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#오구리-캡-2025년-5월"><img src="images/made-oguri.jpg" alt="오구리 캡" width="260"></a> |
 
-캐릭터와 다른 작업은 [3D 모델링 작업 모음](https://github.com/KUMAVINI/personal-3d-modeling-archive-)에 있습니다.
+다른 캐릭터와 작업실 도구는 [3D 모델링 작업 모음](https://github.com/KUMAVINI/personal-3d-modeling-archive-)에 있습니다.
