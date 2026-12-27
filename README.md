@@ -74,10 +74,10 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-"><img src="images/modeling-archive.jpg" alt="3D 모델링 작업 모음" width="100%"></a>
+<a href="https://github.com/KUMAVINI/R.E.P.O_Figure"><img src="images/repo-figure.jpg" alt="R.E.P.O. 피규어" width="100%"></a>
 
-**[3D 모델링 작업 모음](https://github.com/KUMAVINI/personal-3d-modeling-archive-)**<br>
-디오라마, 캐릭터, PC 케이스와 작업실에서 쓰는 도구<br>
+**[R.E.P.O. 피규어](https://github.com/KUMAVINI/R.E.P.O_Figure)**<br>
+직접 모델링하고 출력해서 칠한 피규어. 누르면 입이 벌어집니다<br>
 <sub>🎨 Fusion 360 · 3D 프린팅</sub>
 
 </td>
@@ -86,6 +86,8 @@
 
 ## 🖨️ 3D 모델링
 
-| R.E.P.O. 피규어 | 라이브하우스 디오라마 | PC 오픈 케이스 |
+| 라이브하우스 디오라마 | PC 오픈 케이스 | 3D 프린터 에어 덕트 |
 |:---:|:---:|:---:|
-| <a href="https://github.com/KUMAVINI/R.E.P.O_Figure"><img src="images/made-figure.jpg" alt="R.E.P.O. 피규어" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#라이브하우스-디오라마-2025년-3월"><img src="images/made-diorama.jpg" alt="라이브하우스 디오라마" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#pc-오픈-케이스-2025년-12월"><img src="images/made-pc-case.jpg" alt="PC 오픈 케이스" width="260"></a> |
+| <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#라이브하우스-디오라마-2025년-3월"><img src="images/made-diorama.jpg" alt="라이브하우스 디오라마" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#pc-오픈-케이스-2025년-12월"><img src="images/made-pc-case.jpg" alt="PC 오픈 케이스" width="260"></a> | <a href="https://github.com/KUMAVINI/personal-3d-modeling-archive-#작업실에서-쓰는-것들"><img src="images/made-duct.jpg" alt="3D 프린터 에어 덕트" width="260"></a> |
+
+캐릭터와 다른 작업은 [3D 모델링 작업 모음](https://github.com/KUMAVINI/personal-3d-modeling-archive-)에 있습니다.
