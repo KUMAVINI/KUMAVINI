@@ -6,31 +6,6 @@
 
 *I work in physical AI. This is where I share what I build for fun: robots, local AI tools, Windows utilities and 3D-printed things.*
 
-## 로봇 · 피지컬 AI
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/KUMAVINI/Physical-AI-for-Anyone"><img src="images/physical-ai.jpg" alt="Physical-AI-for-Anyone" width="100%"></a>
-
-**[Physical-AI-for-Anyone](https://github.com/KUMAVINI/Physical-AI-for-Anyone)**<br>
-로봇이 없어도 휴머노이드를 조종하고, AI를 가르치고, 코딩해 보는 피지컬 AI 시뮬레이터<br>
-<sub>Python · Rust · MIT</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/KUMAVINI/2025-mobile-manipulator"><img src="images/mobile-manipulator.jpg" alt="2025 모바일 매니퓰레이터" width="100%"></a>
-
-**[2025 모바일 매니퓰레이터](https://github.com/KUMAVINI/2025-mobile-manipulator)**<br>
-무한궤도 차체에 로봇팔을 얹은 로봇. 설계와 제작부터 자율주행까지<br>
-<sub>ROS2 · DYNAMIXEL</sub>
-
-</td>
-</tr>
-</table>
-
 ## AI · 창작 도구
 
 <table>
@@ -71,6 +46,31 @@
 **[Parts to Character](https://github.com/KUMAVINI/parts-to-character)**<br>
 그림을 파츠로 나뉜 3D 캐릭터로 만드는 실험<br>
 <sub>Rust · GPL-3.0</sub>
+
+</td>
+</tr>
+</table>
+
+## 로봇 · 피지컬 AI
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/KUMAVINI/Physical-AI-for-Anyone"><img src="images/physical-ai.jpg" alt="Physical-AI-for-Anyone" width="100%"></a>
+
+**[Physical-AI-for-Anyone](https://github.com/KUMAVINI/Physical-AI-for-Anyone)**<br>
+로봇이 없어도 휴머노이드를 조종하고, AI를 가르치고, 코딩해 보는 피지컬 AI 시뮬레이터<br>
+<sub>Python · Rust · MIT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/KUMAVINI/2025-mobile-manipulator"><img src="images/mobile-manipulator.jpg" alt="2025 모바일 매니퓰레이터" width="100%"></a>
+
+**[2025 모바일 매니퓰레이터](https://github.com/KUMAVINI/2025-mobile-manipulator)**<br>
+무한궤도 차체에 로봇팔을 얹은 로봇. 설계와 제작부터 자율주행까지<br>
+<sub>ROS2 · DYNAMIXEL</sub>
 
 </td>
 </tr>
