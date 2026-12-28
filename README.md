@@ -21,7 +21,7 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/KUMAVINI/2025-mobile-manipulator"><img src="images/mobile-manipulator-cad.jpg" alt="2025 모바일 매니퓰레이터" width="100%"></a>
+<a href="https://github.com/KUMAVINI/2025-mobile-manipulator"><img src="images/mobile-manipulator.jpg" alt="2025 모바일 매니퓰레이터" width="100%"></a>
 
 **[2025 모바일 매니퓰레이터](https://github.com/KUMAVINI/2025-mobile-manipulator)**<br>
 무한궤도 차체에 로봇팔을 얹은 로봇. 설계와 제작부터 자율주행까지<br>
