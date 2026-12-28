@@ -75,7 +75,7 @@ The Binding of Isaac: Repentance+ 온라인 협동에서 모드를 쓸 수 있�
 <a href="https://github.com/KUMAVINI/Windows-optimizer"><img src="images/wincheck.jpg" alt="WinCheck" width="100%"></a>
 
 **[WinCheck](https://github.com/KUMAVINI/Windows-optimizer)**<br>
-임시 파일, 시작 앱, 메모리, Windows 설정을 한곳에서 정리하는 최적화 앱<br>
+임시 파일, 시작 앱, 메모리, Windows 설정을 버튼 하나로 정리하는 최적화 앱<br>
 <sub>🔵 Python · Rust</sub>
 
 </td>
