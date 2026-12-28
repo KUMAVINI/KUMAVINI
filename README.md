@@ -1,4 +1,4 @@
-<img src="images/hero.webp" alt="KUMAVINI. 만들고 싶은 걸 만듭니다. 로봇, 3D 모델링, AI·Windows 도구" width="100%">
+<img src="images/hero.webp" alt="KUMAVINI. 만들고 싶은 걸 만듭니다. 로봇, 3D 모델링, AI·게임·Windows 도구" width="100%">
 
 본업은 피지컬 AI 쪽이고, 여기에는 **취미로 만든 것들**을 올립니다.
 로봇을 설계해서 움직이고, 내 PC에서 돌아가는 AI와 Windows 도구를 만들고, 3D로 모델링한 것을 출력해서 칠합니다.
