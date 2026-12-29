@@ -1,4 +1,4 @@
-<img src="images/hero.webp" alt="KUMAVINI. 만들고 싶은 걸 만듭니다. 로봇, 3D 모델링, AI·게임·Windows 도구" width="100%">
+<img src="images/hero.svg" alt="KUMAVINI · 로봇, 로컬 AI, 3D 프린팅" width="100%">
 
 본업은 피지컬 AI 쪽이고, 여기에는 **취미로 만든 것들**을 올립니다.
 로봇을 설계해서 움직이고, 내 PC에서 돌아가는 AI와 Windows 도구를 만들고, 3D로 모델링한 것을 출력해서 칠합니다.
@@ -32,11 +32,11 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/KUMAVINI/make-lora-collect-lora"><img src="images/mlcl.jpg" alt="MLCL" width="100%"></a>
+<a href="https://github.com/KUMAVINI/Kimberlite"><img src="images/kimberlite.svg" alt="Kimberlite · RTX 5070 12GB와 RAM 32GB로 Mistral 5 Nano 95B 실행 시 초당 약 28토큰" width="100%"></a>
 
-**[MLCL](https://github.com/KUMAVINI/make-lora-collect-lora)**<br>
-언어 모델과 이미지 모델의 LoRA를 내 GPU로 학습하는 앱<br>
-<sub>Python · MIT</sub>
+**[Kimberlite](https://github.com/KUMAVINI/Kimberlite)**<br>
+Windows에서 RAM과 SSD를 함께 써서 대형 언어 모델을 돌리는 Basalt 기반 추론 엔진<br>
+<sub>C++ · MIT</sub>
 
 </td>
 <td width="50%" valign="top">
