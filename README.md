@@ -5,7 +5,7 @@
 내 PC에서 대형 언어 모델을 돌리고, 로봇팔을 조립하고, 좋아하는 캐릭터를 직접 출력해 칠합니다.<br>
 <sub>I work in physical AI. Here’s what I build for fun with code, motors and a 3D printer.</sub>
 
-[로컬 AI와 창작 도구](#work-1)　·　[로봇](#work-2)　·　[Windows와 게임](#work-3)　·　[3D 모델링](#work-4)　·　[제작 블로그 ↗](https://blog.naver.com/dhelwllcd)
+[로컬 AI와 창작 도구](#work-1)　·　[로봇](#work-2)　·　[Windows와 게임](#work-3)　·　[3D 모델링](#work-4)　·　[사용 도구](#work-5)　·　[제작 블로그 ↗](https://blog.naver.com/dhelwllcd)
 
 <a name="work-1"></a>
 <img src="images/section-1.svg" alt="로컬 AI와 창작 도구" width="100%">
@@ -115,13 +115,28 @@ RAM과 SSD를 함께 써서 Windows에서 대형 언어 모델을 돌리는 Basa
 </tr>
 </table>
 
-<details>
-<summary>작업에 사용하는 도구</summary>
+[3D 작업 전체 보기 ↗](https://github.com/KUMAVINI/personal-3d-modeling-archive-)
 
-- **로봇**　ROS 2 · MuJoCo · DYNAMIXEL · OpenCR
-- **소프트웨어**　Python · PySide6 · PyTorch · C++ · Rust · Go
-- **제작**　Fusion 360 · 3D 프린팅 · 레이저 커팅
+<a name="work-5"></a>
+<img src="images/section-5.svg" alt="작업에 사용하는 도구" width="100%">
 
-</details>
+<table>
+<tr>
+<td width="36%"><strong>로컬 AI</strong></td>
+<td width="64%"><code>Python</code> <code>PyTorch</code> <code>C++</code></td>
+</tr>
+<tr>
+<td><strong>로보틱스</strong></td>
+<td><code>MuJoCo</code> <code>ROS 2</code> <code>OpenCR</code> <code>DYNAMIXEL</code></td>
+</tr>
+<tr>
+<td><strong>앱 개발</strong></td>
+<td><code>Python</code> <code>PySide6</code> <code>Rust</code> <code>Go</code></td>
+</tr>
+<tr>
+<td><strong>설계·제작</strong></td>
+<td><code>Fusion 360</code> <code>3D 프린팅</code> <code>레이저 커팅</code></td>
+</tr>
+</table>
 
-[3D 작업 전체 보기 ↗](https://github.com/KUMAVINI/personal-3d-modeling-archive-)　·　[제작 과정 읽기 ↗](https://blog.naver.com/dhelwllcd)　·　[맨 위로 ↑](#top)
+[제작 과정 읽기 ↗](https://blog.naver.com/dhelwllcd)　·　[맨 위로 ↑](#top)
