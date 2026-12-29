@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104">
+  <title>02 · ROBOTICS</title>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#373c43"/></pattern>
+    <linearGradient id="wire" gradientUnits="userSpaceOnUse" x1="-20" x2="310">
+      <stop stop-color="#101317"/><stop offset=".44" stop-color="#ff6d36"/><stop offset="1" stop-color="#ffda90"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="104" fill="#101317"/>
+  <rect x="680" width="520" height="104" fill="url(#dots)"/>
+  <text x="40" y="65" fill="#ff8448" font-family="Consolas,monospace" font-size="36">02</text>
+  <path d="M119 32l-15 40" stroke="#ff8448" stroke-width="4"/>
+  <text x="150" y="66" fill="#f5f4ef" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="39" letter-spacing="1">ROBOTICS</text>
+  <g transform="translate(900)" fill="none" stroke="url(#wire)" stroke-width="1.6">
+    <path d="M-10 0 L90 0 l60 -50 h190"/>
+    <path d="M-10 6 L90 6 l60 -50 h190"/>
+    <path d="M-10 12 L90 12 l60 -50 h190"/>
+    <path d="M-10 18 L90 18 l60 -50 h190"/>
+    <path d="M-10 24 L90 24 l60 -50 h190"/>
+    <path d="M-10 30 L90 30 l60 -50 h190"/>
+    <path d="M-10 36 L90 36 l60 -50 h190"/>
+    <path d="M-10 42 L90 42 l60 -50 h190"/>
+    <path d="M-10 48 L90 48 l60 -50 h190"/>
+    <path d="M-10 54.0 L90 54.0 l60 -50 h190"/>
+    <path d="M-10 60 L90 60 l60 -50 h190"/>
+    <path d="M-10 66 L90 66 l60 -50 h190"/>
+    <path d="M-10 72 L90 72 l60 -50 h190"/>
+    <path d="M-10 78 L90 78 l60 -50 h190"/>
+    <path d="M-10 84 L90 84 l60 -50 h190"/>
+    <path d="M-10 90 L90 90 l60 -50 h190"/>
+    <path d="M-10 96 L90 96 l60 -50 h190"/>
+    <path d="M-10 102 L90 102 l60 -50 h190"/>
+  </g>
+</svg>
