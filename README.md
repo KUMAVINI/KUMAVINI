@@ -118,25 +118,10 @@ RAM과 SSD를 함께 써서 Windows에서 대형 언어 모델을 돌리는 Basa
 [3D 작업 전체 보기 ↗](https://github.com/KUMAVINI/personal-3d-modeling-archive-)
 
 <a name="work-5"></a>
-<img src="images/section-5.svg" alt="작업에 사용하는 도구" width="100%">
-
-<table>
-<tr>
-<td width="36%"><strong>로컬 AI</strong></td>
-<td width="64%"><code>Python</code> <code>PyTorch</code> <code>C++</code></td>
-</tr>
-<tr>
-<td><strong>로보틱스</strong></td>
-<td><code>MuJoCo</code> <code>ROS 2</code> <code>OpenCR</code> <code>DYNAMIXEL</code></td>
-</tr>
-<tr>
-<td><strong>앱 개발</strong></td>
-<td><code>Python</code> <code>PySide6</code> <code>Rust</code> <code>Go</code></td>
-</tr>
-<tr>
-<td><strong>설계·제작</strong></td>
-<td><code>Fusion 360</code> <code>3D 프린팅</code> <code>레이저 커팅</code></td>
-</tr>
-</table>
+<img src="images/section-5.svg" alt="작업에 사용하는 도구" width="144"><br>
+<sub>로컬 AI　　  Python · PyTorch · C++</sub><br>
+<sub>로보틱스　　MuJoCo · ROS 2 · OpenCR · DYNAMIXEL</sub><br>
+<sub>앱 개발　　  Python · PySide6 · Rust · Go</sub><br>
+<sub>설계·제작　  Fusion 360 · 3D 프린팅 · 레이저 커팅</sub>
 
 [제작 과정 읽기 ↗](https://blog.naver.com/dhelwllcd)　·　[맨 위로 ↑](#top)
