@@ -19,8 +19,8 @@
 <sub>Python · PySide6 · MIT</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/KUMAVINI/Kimberlite"><img src="images/kimberlite.svg" alt="Kimberlite · RTX 5070 12GB와 RAM 32GB로 Mistral 5 Nano 95B 실행 시 초당 약 28토큰" width="100%"></a><br>
-<strong><a href="https://github.com/KUMAVINI/Kimberlite">Kimberlite ↗</a></strong><br>
+<a href="https://github.com/KUMAVINI/Dolmen"><img src="images/dolmen.svg" alt="Dolmen · RTX 5070 12GB와 RAM 32GB로 Mistral 5 Nano 95B 실행 시 초당 약 30토큰" width="100%"></a><br>
+<strong><a href="https://github.com/KUMAVINI/Dolmen">Dolmen ↗</a></strong><br>
 RAM과 SSD를 함께 써서 Windows에서 대형 언어 모델을 돌리는 Basalt 기반 엔진<br>
 <sub>C++ · MIT</sub>
 </td>
