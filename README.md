@@ -80,10 +80,14 @@ RAM과 SSD를 함께 써서 Windows에서 대형 언어 모델을 돌리는 Basa
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle">
-<a href="https://github.com/KUMAVINI/secret-chat"><img src="images/secret-chat.jpg" alt="비밀채팅" width="100%"></a>
+<td width="50%" valign="top">
+<a href="https://github.com/KUMAVINI/LUMA"><img src="images/luma.jpg" alt="LUMA" width="100%"></a><br>
+<strong><a href="https://github.com/KUMAVINI/LUMA">LUMA ↗</a></strong><br>
+32밴드 EQ로 소리를 다듬고 휴대폰 브라우저로도 조작하는 음악 플레이어<br>
+<sub>Python · C++ · MIT</sub>
 </td>
-<td width="50%" valign="middle">
+<td width="50%" valign="top">
+<a href="https://github.com/KUMAVINI/secret-chat"><img src="images/secret-chat.jpg" alt="비밀채팅" width="100%"></a><br>
 <strong><a href="https://github.com/KUMAVINI/secret-chat">비밀채팅 ↗</a></strong><br>
 방을 연 PC가 서버가 되는 1:1 채팅 앱. 대화는 저장하지 않습니다.<br>
 <sub>Go · Windows · 초기 버전</sub>
